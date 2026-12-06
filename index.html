@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Siddhi ♥</title>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:wght@600&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+
+  <!-- PAGE 1: SURPRISE + WISH -->
+  <section id="page1" class="page active">
+    <div class="box">
+      <button id="open-gift" class="gift-btn">🎁<span>Tap to Open Surprise</span></button>
+      <div id="wish-box" hidden>
+        <p class="tag">A Special Day For You</p>
+        <h1>Happy Birthday, <em>Siddhi</em> ♥</h1>
+        <p class="desc">Happy Birthday 💖✨
+Aaj ka din sirf tumhara hai. Bhagwan kare tumhari har wish poori ho, tumhare saare sapne sach hon aur life mein bas khushiyan hi khushiyan rahein. Tum hamesha aise hi muskurati raho, kyunki tumhari smile bahut pyaari hai.
+
+Aaj apne doston ke saath khoob enjoy karo, masti karo, cake khao aur apna din poori tarah se jiyo. Tumhe duniya ki saari khushiyan mile, yahi meri dua hai.
+
+Once again, Happy Birthday! 🩷✨!</p>
+        <button id="to-page2" class="btn">Next: Cut the Cake 🎂 →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2: BIRTHDAY CAKE -->
+  <section id="page2" class="page">
+    <div class="box">
+      <p class="tag">Make a Wish ✨</p>
+      <h2>Blow Your Birthday Candles</h2>
+      <div id="cake" class="cake">
+        <div class="candles">
+          <span class="candle"><i class="flame"></i></span>
+          <span class="candle"><i class="flame"></i></span>
+          <span class="candle"><i class="flame"></i></span>
+        </div>
+        <div class="tier-top"></div>
+        <div class="tier-bot"></div>
+      </div>
+      <p id="cake-msg" class="desc">Aankhein band karke wish maango aur candles bujhao!</p>
+      <div class="actions">
+        <button id="blow-btn" class="btn">Blow Candles 🕯️</button>
+        <button id="to-page3" class="btn btn-soft">Next: Our Memories 📸 →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 3: 6-7 PHOTOS + WISHES -->
+  <section id="page3" class="page">
+    <div class="wrap">
+      <p class="tag">Memory Wall</p>
+      <h2>Our Favorite Moments ♥</h2>
+      <p class="desc">Kisi bhi photo par click karke memory padho</p>
+      <p>Happy Birthday meri jaanu Siyaa! 🎂💖
+
+Aaj ka din sirf tumhara hai. Tumhari muskurahat meri sabse favourite cheez hai, aur jab tum hasti ho toh meri saari tension gayab ho jaati hai. Tumhare aane se meri life bahut khoobsurat ho gayi hai.
+
+Bhagwan kare tumhari har wish poori ho aur tumhari life mein bas khushiyan hi khushiyan rahein. Tum hamesha aise hi hansti raho.
+
+Aaj hum mil nahi paaye, lekin meri khushi tumhari khushi mein hai. Tum apne doston ke saath khoob enjoy karo aur apna din poori tarah se jiyo.
+
+Agle mahine jab hum milenge, toh main tumhe tight hug dunga aur poora din tumhare saath bitaunga. Hum ghoomenge, tumhari pasand ka khana khayenge aur dher saari baatein karenge.
+
+Tum meri dost ho, meri partner ho aur meri sabse pyaari jaan ho. Main hamesha tumhare saath hoon, chahe door hoon ya paas.
+
+I love you babuuu hamesha aur hamesha 😚😚🩷</p>
+      <div id="grid" class="grid"></div>
+
+      <div class="letter">
+        <h3>Dear Siddhi,</h3>
+        <p>Happy Birthday! Hamesha aise hi hasti raho, khush raho, aur meri life mein apna pyaar banaye rakho. Love you always! ♥</p>
+        <p class="sign">— Forever Yours</p>
+      </div>
+      <button id="replay-btn" class="btn btn-soft">Replay Surprise ↻</button>
+    </div>
+  </section>
+
+  <!-- PHOTO POPUP MODAL -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-box">
+      <button id="m-close" class="m-close">×</button>
+      <img id="m-img" src="" alt="" />
+      <h3 id="m-cap"></h3>
+      <p id="m-note"></p>
+    </div>
+  </div>
+
+  <script src="script.js">
+  </script>
+</body>
+</html>
